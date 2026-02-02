@@ -1,0 +1,36 @@
+{
+  "api": {
+    "api_key": "YOUR_API_KEY_HERE",
+    "api_secret": "YOUR_API_SECRET_HERE",
+    "testnet": true,
+    "comment": "Set testnet to false for production trading"
+  },
+  "trading": {
+    "symbols": [
+      "BTC-USD-PERP",
+      "ETH-USD-PERP"
+    ],
+    "take_profit_percent": 0.5,
+    "stop_loss_percent": 0.5,
+    "max_position_size_percent": 10.0,
+    "max_concurrent_trades": 5,
+    "timeframe": "1m"
+  },
+  "indicators": {
+    "rsi_period": 14,
+    "rsi_oversold": 30,
+    "rsi_overbought": 70,
+    "ema_short": 9,
+    "ema_long": 21,
+    "bb_period": 20,
+    "bb_std": 2.0,
+    "volume_threshold": 1.5,
+    "min_signal_strength": 0.75
+  },
+  "risk_management": {
+    "max_daily_loss_percent": 5.0,
+    "max_drawdown_percent": 10.0,
+    "trailing_stop_enabled": false,
+    "trailing_stop_percent": 0.3
+  }
+}
